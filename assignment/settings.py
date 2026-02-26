@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-g+=-*rxy8vvn^d2kfm(y1)!-)9e1zeo9prtagi!z=k(kcbt3=5
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['Pavani123.pythonanywhere.com','127.0.0.1']
 
 
 # Application definition
@@ -115,4 +115,5 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
-STATIC_URL = 'static/'
+STATIC_URL = '/static/'
+STATIC_ROOT='/home/Pavani123/Django-Activity/staticfiles'
